@@ -12,7 +12,7 @@ media3 = "1.11.1"
 commons = "7.1.1"
 #Other
 autofittextview = "0.2.1"
-gestureviews = "2.9.0"
+gestureviews = "2.10.0"
 rootshell = "bc7e5d398e"
 roottools = "965c154e20"
 zip4j = "2.11.6"
